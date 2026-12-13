@@ -1,0 +1,79 @@
+{
+  "name": "Wczesne kino trikowe / teatr iluzji",
+  "category": "Kino",
+  "era_or_movement": "Francja, 1896–1912",
+  "description": "Ręcznie kolorowana, teatralna scena: pastelowe plamy, ciepłe światło ramp i czarująca naiwność wczesnego kina trikowego.",
+  "contrast": 0.08,
+  "saturation": 1.2,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    60,
+    46,
+    80
+  ],
+  "highlight_tint": [
+    255,
+    238,
+    204
+  ],
+  "tint_color": [
+    255,
+    214,
+    170
+  ],
+  "tint_strength": 0.12,
+  "palette": [
+    [
+      214,
+      144,
+      148
+    ],
+    [
+      96,
+      148,
+      146
+    ],
+    [
+      232,
+      200,
+      124
+    ],
+    [
+      168,
+      148,
+      190
+    ],
+    [
+      244,
+      228,
+      196
+    ]
+  ],
+  "palette_strength": 0.55,
+  "brush_shape": "RoundSoft",
+  "min_brush_size": 1.2,
+  "max_brush_size": 5.0,
+  "stroke_length": 10.0,
+  "curvature": 0.35,
+  "flow_alignment": 0.66,
+  "opacity": 0.92,
+  "wet_mix": 0.12,
+  "color_jitter_hue": 0.03,
+  "color_jitter_val": 0.05,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    30,
+    24,
+    26
+  ],
+  "impasto_strength": 0.0,
+  "canvas_texture": "None",
+  "texture_strength": 0.0,
+  "halation": 0.16,
+  "grain": 0.26,
+  "vignette": 0.42,
+  "scratches": 0.2,
+  "pixel_size": 0
+}

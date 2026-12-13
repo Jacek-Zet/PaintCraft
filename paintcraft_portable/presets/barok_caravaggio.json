@@ -1,0 +1,79 @@
+{
+  "name": "Barok / Caravaggio",
+  "category": "Malarstwo",
+  "era_or_movement": "Włochy, 1595–1610",
+  "description": "Teatralny światłocień: głębokie czernie, ciepłe światło i ciężka, olejna materia malarska.",
+  "contrast": 0.4,
+  "saturation": 1.1,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    10,
+    10,
+    14
+  ],
+  "highlight_tint": [
+    255,
+    238,
+    205
+  ],
+  "tint_color": [
+    150,
+    95,
+    45
+  ],
+  "tint_strength": 0.1,
+  "palette": [
+    [
+      14,
+      12,
+      14
+    ],
+    [
+      72,
+      54,
+      38
+    ],
+    [
+      196,
+      152,
+      96
+    ],
+    [
+      255,
+      238,
+      205
+    ],
+    [
+      94,
+      72,
+      58
+    ]
+  ],
+  "palette_strength": 0.42,
+  "brush_shape": "PaletteKnife",
+  "min_brush_size": 2.5,
+  "max_brush_size": 20.0,
+  "stroke_length": 18.0,
+  "curvature": 0.3,
+  "flow_alignment": 0.5,
+  "opacity": 0.95,
+  "wet_mix": 0.15,
+  "color_jitter_hue": 0.03,
+  "color_jitter_val": 0.1,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    18,
+    14,
+    12
+  ],
+  "impasto_strength": 0.45,
+  "canvas_texture": "Canvas",
+  "texture_strength": 0.25,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

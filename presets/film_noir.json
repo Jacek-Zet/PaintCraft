@@ -1,0 +1,79 @@
+{
+  "name": "Film Noir",
+  "category": "Kino",
+  "era_or_movement": "Hollywood, 1941–1958",
+  "description": "Twarde światłocienie, dymna czerń i chłodne, srebrzyste półtony niczym kadr z czarnego kryminału.",
+  "contrast": 0.42,
+  "saturation": 0.0,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    10,
+    12,
+    20
+  ],
+  "highlight_tint": [
+    212,
+    210,
+    204
+  ],
+  "tint_color": [
+    255,
+    255,
+    255
+  ],
+  "tint_strength": 0.0,
+  "palette": [
+    [
+      6,
+      7,
+      10
+    ],
+    [
+      28,
+      32,
+      40
+    ],
+    [
+      78,
+      84,
+      92
+    ],
+    [
+      158,
+      162,
+      166
+    ],
+    [
+      226,
+      226,
+      222
+    ]
+  ],
+  "palette_strength": 0.55,
+  "brush_shape": "DryBrush",
+  "min_brush_size": 1.2,
+  "max_brush_size": 4.6,
+  "stroke_length": 9.0,
+  "curvature": 0.15,
+  "flow_alignment": 0.8,
+  "opacity": 0.95,
+  "wet_mix": 0.08,
+  "color_jitter_hue": 0.0,
+  "color_jitter_val": 0.04,
+  "ink_edges": false,
+  "ink_threshold": 0.4,
+  "ink_thickness": 2.0,
+  "ink_color": [
+    8,
+    8,
+    10
+  ],
+  "impasto_strength": 0.0,
+  "canvas_texture": "None",
+  "texture_strength": 0.0,
+  "halation": 0.06,
+  "grain": 0.38,
+  "vignette": 0.4,
+  "scratches": 0.14,
+  "pixel_size": 0
+}

@@ -1,0 +1,89 @@
+{
+  "name": "Neo-noir",
+  "category": "Kino",
+  "era_or_movement": "od lat 80.",
+  "description": "Cienie klasycznego noir w neonowym mieście: mokra czerń, turkusowe światła i czerwone akcenty naładowane niepokojem.",
+  "contrast": 0.38,
+  "saturation": 1.1,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    6,
+    10,
+    22
+  ],
+  "highlight_tint": [
+    226,
+    238,
+    255
+  ],
+  "tint_color": [
+    255,
+    255,
+    255
+  ],
+  "tint_strength": 0.0,
+  "palette": [
+    [
+      4,
+      6,
+      14
+    ],
+    [
+      18,
+      28,
+      52
+    ],
+    [
+      40,
+      92,
+      150
+    ],
+    [
+      12,
+      180,
+      190
+    ],
+    [
+      220,
+      40,
+      70
+    ],
+    [
+      232,
+      238,
+      244
+    ],
+    [
+      120,
+      60,
+      140
+    ]
+  ],
+  "palette_strength": 0.5,
+  "brush_shape": "DryBrush",
+  "min_brush_size": 1.2,
+  "max_brush_size": 4.8,
+  "stroke_length": 9.0,
+  "curvature": 0.2,
+  "flow_alignment": 0.82,
+  "opacity": 0.95,
+  "wet_mix": 0.08,
+  "color_jitter_hue": 0.0,
+  "color_jitter_val": 0.04,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    10,
+    12,
+    20
+  ],
+  "impasto_strength": 0.0,
+  "canvas_texture": "None",
+  "texture_strength": 0.0,
+  "halation": 0.16,
+  "grain": 0.3,
+  "vignette": 0.46,
+  "scratches": 0.06,
+  "pixel_size": 0
+}

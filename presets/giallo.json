@@ -1,0 +1,79 @@
+{
+  "name": "Giallo",
+  "category": "Kino",
+  "era_or_movement": "Włochy, lata 70.",
+  "description": "Krwawe czerwienie, głębokie cienie i nerwowa faktura włoskiego thrillera.",
+  "contrast": 0.38,
+  "saturation": 1.55,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    30,
+    0,
+    16
+  ],
+  "highlight_tint": [
+    255,
+    224,
+    205
+  ],
+  "tint_color": [
+    178,
+    16,
+    40
+  ],
+  "tint_strength": 0.2,
+  "palette": [
+    [
+      14,
+      10,
+      12
+    ],
+    [
+      126,
+      16,
+      32
+    ],
+    [
+      212,
+      38,
+      48
+    ],
+    [
+      36,
+      92,
+      96
+    ],
+    [
+      232,
+      220,
+      200
+    ]
+  ],
+  "palette_strength": 0.5,
+  "brush_shape": "RoundSoft",
+  "min_brush_size": 1.0,
+  "max_brush_size": 4.0,
+  "stroke_length": 7.0,
+  "curvature": 0.2,
+  "flow_alignment": 0.82,
+  "opacity": 0.95,
+  "wet_mix": 0.1,
+  "color_jitter_hue": 0.04,
+  "color_jitter_val": 0.06,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    22,
+    12,
+    14
+  ],
+  "impasto_strength": 0.0,
+  "canvas_texture": "None",
+  "texture_strength": 0.0,
+  "halation": 0.14,
+  "grain": 0.3,
+  "vignette": 0.34,
+  "scratches": 0.1,
+  "pixel_size": 0
+}

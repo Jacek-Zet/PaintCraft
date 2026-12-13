@@ -1,0 +1,79 @@
+{
+  "name": "Komiks superbohaterski / srebrna era",
+  "category": "Komiks",
+  "era_or_movement": "USA, lata 60.",
+  "description": "Gruby kontur, płaskie nasycone plamy i rastrowane cienie — dynamika amerykańskiego komiksu.",
+  "contrast": 0.2,
+  "saturation": 1.55,
+  "posterize_levels": 5,
+  "shadow_tint": [
+    30,
+    30,
+    95
+  ],
+  "highlight_tint": [
+    255,
+    240,
+    210
+  ],
+  "tint_color": [
+    255,
+    255,
+    255
+  ],
+  "tint_strength": 0.0,
+  "palette": [
+    [
+      212,
+      46,
+      42
+    ],
+    [
+      34,
+      76,
+      168
+    ],
+    [
+      242,
+      196,
+      52
+    ],
+    [
+      238,
+      232,
+      218
+    ],
+    [
+      24,
+      24,
+      30
+    ]
+  ],
+  "palette_strength": 0.45,
+  "brush_shape": "BristleFlat",
+  "min_brush_size": 3.0,
+  "max_brush_size": 20.0,
+  "stroke_length": 16.0,
+  "curvature": 0.2,
+  "flow_alignment": 0.65,
+  "opacity": 1.0,
+  "wet_mix": 0.0,
+  "color_jitter_hue": 0.02,
+  "color_jitter_val": 0.05,
+  "ink_edges": true,
+  "ink_threshold": 0.5,
+  "ink_thickness": 3.4,
+  "ink_color": [
+    12,
+    12,
+    20
+  ],
+  "impasto_strength": 0.0,
+  "canvas_texture": "ComicHalftone",
+  "texture_strength": 0.45,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

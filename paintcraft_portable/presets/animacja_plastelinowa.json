@@ -1,0 +1,84 @@
+{
+  "name": "Animacja plastelinowa / stop-motion",
+  "category": "Animacja",
+  "era_or_movement": "od lat 20. XX w.",
+  "description": "Namacalna materia gliny i papieru: zaokrąglone formy, odciski palców, ciepłe światło studyjne i lekka, ręczna nieregularność.",
+  "contrast": 0.12,
+  "saturation": 1.15,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    46,
+    36,
+    30
+  ],
+  "highlight_tint": [
+    255,
+    238,
+    206
+  ],
+  "tint_color": [
+    255,
+    214,
+    164
+  ],
+  "tint_strength": 0.08,
+  "palette": [
+    [
+      48,
+      36,
+      28
+    ],
+    [
+      120,
+      78,
+      52
+    ],
+    [
+      196,
+      140,
+      84
+    ],
+    [
+      236,
+      196,
+      140
+    ],
+    [
+      246,
+      232,
+      204
+    ],
+    [
+      104,
+      120,
+      92
+    ]
+  ],
+  "palette_strength": 0.35,
+  "brush_shape": "RoundSoft",
+  "min_brush_size": 2.8,
+  "max_brush_size": 18.0,
+  "stroke_length": 18.0,
+  "curvature": 0.55,
+  "flow_alignment": 0.4,
+  "opacity": 0.96,
+  "wet_mix": 0.2,
+  "color_jitter_hue": 0.08,
+  "color_jitter_val": 0.12,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    38,
+    30,
+    24
+  ],
+  "impasto_strength": 0.5,
+  "canvas_texture": "Canvas",
+  "texture_strength": 0.36,
+  "halation": 0.05,
+  "grain": 0.1,
+  "vignette": 0.16,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

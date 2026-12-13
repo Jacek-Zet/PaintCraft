@@ -1,0 +1,79 @@
+{
+  "name": "Mid-century modern / animacja",
+  "category": "Animacja",
+  "era_or_movement": "USA, lata 50.",
+  "description": "Uproszczone, geometryczne formy, ograniczona paleta i ekspresyjna, nowoczesna kreska.",
+  "contrast": 0.18,
+  "saturation": 1.3,
+  "posterize_levels": 4,
+  "shadow_tint": [
+    40,
+    60,
+    90
+  ],
+  "highlight_tint": [
+    255,
+    240,
+    210
+  ],
+  "tint_color": [
+    255,
+    220,
+    170
+  ],
+  "tint_strength": 0.08,
+  "palette": [
+    [
+      212,
+      72,
+      58
+    ],
+    [
+      70,
+      120,
+      150
+    ],
+    [
+      236,
+      196,
+      84
+    ],
+    [
+      236,
+      228,
+      206
+    ],
+    [
+      44,
+      44,
+      52
+    ]
+  ],
+  "palette_strength": 0.55,
+  "brush_shape": "BristleFlat",
+  "min_brush_size": 3.0,
+  "max_brush_size": 20.0,
+  "stroke_length": 20.0,
+  "curvature": 0.55,
+  "flow_alignment": 0.4,
+  "opacity": 0.95,
+  "wet_mix": 0.1,
+  "color_jitter_hue": 0.04,
+  "color_jitter_val": 0.08,
+  "ink_edges": true,
+  "ink_threshold": 0.58,
+  "ink_thickness": 1.6,
+  "ink_color": [
+    30,
+    30,
+    40
+  ],
+  "impasto_strength": 0.0,
+  "canvas_texture": "WatercolorPaper",
+  "texture_strength": 0.3,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

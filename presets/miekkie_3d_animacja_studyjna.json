@@ -1,0 +1,79 @@
+{
+  "name": "Miękkie 3D / animacja studyjna",
+  "category": "Animacja",
+  "era_or_movement": "od lat 90.",
+  "description": "Ciepłe, miękkie światło, gładkie przejścia i detal, który pozostaje przyjazny i trójwymiarowy.",
+  "contrast": 0.05,
+  "saturation": 1.2,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    50,
+    55,
+    90
+  ],
+  "highlight_tint": [
+    255,
+    240,
+    220
+  ],
+  "tint_color": [
+    255,
+    220,
+    190
+  ],
+  "tint_strength": 0.06,
+  "palette": [
+    [
+      240,
+      190,
+      120
+    ],
+    [
+      96,
+      148,
+      180
+    ],
+    [
+      220,
+      120,
+      100
+    ],
+    [
+      246,
+      232,
+      206
+    ],
+    [
+      80,
+      80,
+      96
+    ]
+  ],
+  "palette_strength": 0.3,
+  "brush_shape": "RoundSoft",
+  "min_brush_size": 1.5,
+  "max_brush_size": 11.0,
+  "stroke_length": 12.0,
+  "curvature": 0.45,
+  "flow_alignment": 0.7,
+  "opacity": 0.85,
+  "wet_mix": 0.25,
+  "color_jitter_hue": 0.015,
+  "color_jitter_val": 0.04,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    30,
+    28,
+    30
+  ],
+  "impasto_strength": 0.05,
+  "canvas_texture": "SmoothCel",
+  "texture_strength": 0.1,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

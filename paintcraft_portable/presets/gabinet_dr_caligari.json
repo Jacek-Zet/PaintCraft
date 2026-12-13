@@ -1,0 +1,84 @@
+{
+  "name": "Gabinet dr Caligari",
+  "category": "Kino",
+  "era_or_movement": "Niemcy, 1920",
+  "description": "Niemiecki ekspresjonizm: ostre, nienaturalne światłocienie, zimne zielenie i koślawa geometria malowanych dekoracji.",
+  "contrast": 0.58,
+  "saturation": 0.65,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    10,
+    22,
+    20
+  ],
+  "highlight_tint": [
+    236,
+    232,
+    208
+  ],
+  "tint_color": [
+    88,
+    112,
+    94
+  ],
+  "tint_strength": 0.1,
+  "palette": [
+    [
+      8,
+      12,
+      10
+    ],
+    [
+      30,
+      52,
+      42
+    ],
+    [
+      74,
+      96,
+      72
+    ],
+    [
+      160,
+      164,
+      128
+    ],
+    [
+      214,
+      206,
+      176
+    ],
+    [
+      122,
+      34,
+      28
+    ]
+  ],
+  "palette_strength": 0.6,
+  "brush_shape": "PaletteKnife",
+  "min_brush_size": 2.0,
+  "max_brush_size": 7.0,
+  "stroke_length": 16.0,
+  "curvature": 0.45,
+  "flow_alignment": 0.66,
+  "opacity": 0.95,
+  "wet_mix": 0.2,
+  "color_jitter_hue": 0.05,
+  "color_jitter_val": 0.08,
+  "ink_edges": true,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.8,
+  "ink_color": [
+    12,
+    16,
+    14
+  ],
+  "impasto_strength": 0.2,
+  "canvas_texture": "Canvas",
+  "texture_strength": 0.12,
+  "halation": 0.03,
+  "grain": 0.24,
+  "vignette": 0.46,
+  "scratches": 0.12,
+  "pixel_size": 0
+}

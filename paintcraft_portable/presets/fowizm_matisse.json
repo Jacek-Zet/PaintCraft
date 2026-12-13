@@ -1,0 +1,84 @@
+{
+  "name": "Fowizm / Matisse",
+  "category": "Malarstwo",
+  "era_or_movement": "Henri Matisse, 1905–1914",
+  "description": "Płaskie, śmiałe płaszczyzny czystego koloru, taneczny rytm i dekoracyjna swoboda formy — kolor ważniejszy niż rzeczywistość.",
+  "contrast": 0.1,
+  "saturation": 1.95,
+  "posterize_levels": 6,
+  "shadow_tint": [
+    40,
+    30,
+    90
+  ],
+  "highlight_tint": [
+    255,
+    240,
+    200
+  ],
+  "tint_color": [
+    255,
+    255,
+    255
+  ],
+  "tint_strength": 0.0,
+  "palette": [
+    [
+      32,
+      72,
+      158
+    ],
+    [
+      214,
+      66,
+      44
+    ],
+    [
+      28,
+      136,
+      92
+    ],
+    [
+      242,
+      186,
+      58
+    ],
+    [
+      226,
+      116,
+      148
+    ],
+    [
+      246,
+      236,
+      214
+    ]
+  ],
+  "palette_strength": 0.78,
+  "brush_shape": "BristleFlat",
+  "min_brush_size": 5.0,
+  "max_brush_size": 32.0,
+  "stroke_length": 20.0,
+  "curvature": 0.15,
+  "flow_alignment": 0.25,
+  "opacity": 1.0,
+  "wet_mix": 0.02,
+  "color_jitter_hue": 0.04,
+  "color_jitter_val": 0.06,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    30,
+    20,
+    20
+  ],
+  "impasto_strength": 0.04,
+  "canvas_texture": "Canvas",
+  "texture_strength": 0.1,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

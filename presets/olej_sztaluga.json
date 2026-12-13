@@ -1,0 +1,84 @@
+{
+  "name": "Olej / sztaluga",
+  "category": "Malarstwo",
+  "era_or_movement": "Europa, XVII–XIX w.",
+  "description": "Grubo kładziona farba olejna, widoczne pociągnięcia pędzla i głęboka, werniksowana faktura klasycznego malarstwa sztalugowego.",
+  "contrast": 0.25,
+  "saturation": 1.15,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    20,
+    18,
+    16
+  ],
+  "highlight_tint": [
+    255,
+    242,
+    214
+  ],
+  "tint_color": [
+    255,
+    214,
+    160
+  ],
+  "tint_strength": 0.06,
+  "palette": [
+    [
+      22,
+      18,
+      16
+    ],
+    [
+      72,
+      50,
+      32
+    ],
+    [
+      132,
+      92,
+      52
+    ],
+    [
+      196,
+      150,
+      96
+    ],
+    [
+      240,
+      220,
+      184
+    ],
+    [
+      120,
+      64,
+      50
+    ]
+  ],
+  "palette_strength": 0.35,
+  "brush_shape": "BristleFlat",
+  "min_brush_size": 3.0,
+  "max_brush_size": 24.0,
+  "stroke_length": 22.0,
+  "curvature": 0.35,
+  "flow_alignment": 0.55,
+  "opacity": 0.96,
+  "wet_mix": 0.12,
+  "color_jitter_hue": 0.04,
+  "color_jitter_val": 0.08,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    24,
+    18,
+    14
+  ],
+  "impasto_strength": 0.72,
+  "canvas_texture": "Canvas",
+  "texture_strength": 0.3,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

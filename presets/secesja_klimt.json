@@ -1,0 +1,84 @@
+{
+  "name": "Secesja / Klimt",
+  "category": "Malarstwo",
+  "era_or_movement": "Wiedeń, 1897–1918",
+  "description": "Złote światła, dekoracyjny blask i miękkie, mozaikowe plamy — portret jak ozdobny złoty relief.",
+  "contrast": 0.08,
+  "saturation": 1.25,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    50,
+    35,
+    20
+  ],
+  "highlight_tint": [
+    255,
+    224,
+    130
+  ],
+  "tint_color": [
+    255,
+    196,
+    90
+  ],
+  "tint_strength": 0.16,
+  "palette": [
+    [
+      26,
+      22,
+      18
+    ],
+    [
+      212,
+      168,
+      78
+    ],
+    [
+      246,
+      214,
+      132
+    ],
+    [
+      46,
+      92,
+      84
+    ],
+    [
+      162,
+      76,
+      72
+    ],
+    [
+      236,
+      220,
+      196
+    ]
+  ],
+  "palette_strength": 0.42,
+  "brush_shape": "PaletteKnife",
+  "min_brush_size": 2.0,
+  "max_brush_size": 14.0,
+  "stroke_length": 16.0,
+  "curvature": 0.45,
+  "flow_alignment": 0.6,
+  "opacity": 0.85,
+  "wet_mix": 0.25,
+  "color_jitter_hue": 0.08,
+  "color_jitter_val": 0.14,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    40,
+    30,
+    18
+  ],
+  "impasto_strength": 0.65,
+  "canvas_texture": "Canvas",
+  "texture_strength": 0.25,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

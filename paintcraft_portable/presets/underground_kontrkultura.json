@@ -1,0 +1,74 @@
+{
+  "name": "Underground / kontrkultura",
+  "category": "Komiks",
+  "era_or_movement": "San Francisco, lata 60.",
+  "description": "Zadziorna, gęsta kreska, papierowa faktura i brudne, ziemiste kolory kontrkultury.",
+  "contrast": 0.12,
+  "saturation": 1.25,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    30,
+    30,
+    50
+  ],
+  "highlight_tint": [
+    255,
+    242,
+    220
+  ],
+  "tint_color": [
+    220,
+    190,
+    150
+  ],
+  "tint_strength": 0.08,
+  "palette": [
+    [
+      36,
+      30,
+      24
+    ],
+    [
+      120,
+      92,
+      64
+    ],
+    [
+      196,
+      164,
+      120
+    ],
+    [
+      232,
+      216,
+      190
+    ]
+  ],
+  "palette_strength": 0.4,
+  "brush_shape": "DryBrush",
+  "min_brush_size": 1.5,
+  "max_brush_size": 14.0,
+  "stroke_length": 14.0,
+  "curvature": 0.45,
+  "flow_alignment": 0.45,
+  "opacity": 0.9,
+  "wet_mix": 0.1,
+  "color_jitter_hue": 0.05,
+  "color_jitter_val": 0.1,
+  "ink_edges": true,
+  "ink_threshold": 0.58,
+  "ink_thickness": 2.6,
+  "ink_color": [
+    25,
+    20,
+    18
+  ],
+  "impasto_strength": 0.05,
+  "canvas_texture": "WatercolorPaper",
+  "texture_strength": 0.35,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

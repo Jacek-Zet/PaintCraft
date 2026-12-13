@@ -1,0 +1,84 @@
+{
+  "name": "Akwarela",
+  "category": "Malarstwo",
+  "era_or_movement": "technika, XVIII–XIX w.",
+  "description": "Półprzezroczyste plamy koloru rozlewające się na mokrym papierze: jasne prześwity, miękkie krawędzie i widoczna faktura arkusza.",
+  "contrast": 0.04,
+  "saturation": 1.18,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    92,
+    110,
+    132
+  ],
+  "highlight_tint": [
+    255,
+    252,
+    240
+  ],
+  "tint_color": [
+    220,
+    236,
+    246
+  ],
+  "tint_strength": 0.05,
+  "palette": [
+    [
+      246,
+      244,
+      230
+    ],
+    [
+      176,
+      198,
+      214
+    ],
+    [
+      128,
+      158,
+      176
+    ],
+    [
+      206,
+      186,
+      158
+    ],
+    [
+      170,
+      136,
+      120
+    ],
+    [
+      118,
+      142,
+      110
+    ]
+  ],
+  "palette_strength": 0.42,
+  "brush_shape": "WatercolorBlot",
+  "min_brush_size": 3.5,
+  "max_brush_size": 24.0,
+  "stroke_length": 28.0,
+  "curvature": 0.5,
+  "flow_alignment": 0.35,
+  "opacity": 0.56,
+  "wet_mix": 0.64,
+  "color_jitter_hue": 0.04,
+  "color_jitter_val": 0.08,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    60,
+    70,
+    90
+  ],
+  "impasto_strength": 0.0,
+  "canvas_texture": "WatercolorPaper",
+  "texture_strength": 0.46,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

@@ -1,0 +1,84 @@
+{
+  "name": "Renesans / Leonardo",
+  "category": "Malarstwo",
+  "era_or_movement": "Włochy, 1480–1519",
+  "description": "Sfumato: dymne przejścia światła i cienia, miękkie kontury, ziemista paleta i anatomiczna precyzja wysokiego renesansu.",
+  "contrast": 0.16,
+  "saturation": 1.0,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    28,
+    32,
+    28
+  ],
+  "highlight_tint": [
+    255,
+    244,
+    218
+  ],
+  "tint_color": [
+    230,
+    205,
+    160
+  ],
+  "tint_strength": 0.05,
+  "palette": [
+    [
+      18,
+      18,
+      16
+    ],
+    [
+      54,
+      48,
+      38
+    ],
+    [
+      112,
+      92,
+      64
+    ],
+    [
+      168,
+      138,
+      96
+    ],
+    [
+      218,
+      190,
+      150
+    ],
+    [
+      244,
+      232,
+      206
+    ]
+  ],
+  "palette_strength": 0.35,
+  "brush_shape": "RoundSoft",
+  "min_brush_size": 2.2,
+  "max_brush_size": 16.0,
+  "stroke_length": 24.0,
+  "curvature": 0.55,
+  "flow_alignment": 0.45,
+  "opacity": 0.86,
+  "wet_mix": 0.5,
+  "color_jitter_hue": 0.01,
+  "color_jitter_val": 0.03,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    30,
+    26,
+    20
+  ],
+  "impasto_strength": 0.18,
+  "canvas_texture": "Canvas",
+  "texture_strength": 0.18,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

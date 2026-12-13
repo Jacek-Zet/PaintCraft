@@ -1,0 +1,84 @@
+{
+  "name": "Ekspresjonizm / Munch",
+  "category": "Malarstwo",
+  "era_or_movement": "Edvard Munch, 1893–1910",
+  "description": "Gorączkowe, faliste linie, jaskrawy pomarańcz przeciw zimnemu błękitowi i ciężka impastowa materia — niepokój zamiast spokoju.",
+  "contrast": 0.22,
+  "saturation": 1.38,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    22,
+    30,
+    72
+  ],
+  "highlight_tint": [
+    255,
+    208,
+    128
+  ],
+  "tint_color": [
+    255,
+    255,
+    255
+  ],
+  "tint_strength": 0.0,
+  "palette": [
+    [
+      24,
+      36,
+      86
+    ],
+    [
+      32,
+      94,
+      124
+    ],
+    [
+      232,
+      132,
+      44
+    ],
+    [
+      244,
+      196,
+      88
+    ],
+    [
+      166,
+      46,
+      52
+    ],
+    [
+      232,
+      214,
+      190
+    ]
+  ],
+  "palette_strength": 0.55,
+  "brush_shape": "BristleFlat",
+  "min_brush_size": 2.2,
+  "max_brush_size": 18.0,
+  "stroke_length": 48.0,
+  "curvature": 0.95,
+  "flow_alignment": 0.9,
+  "opacity": 0.92,
+  "wet_mix": 0.08,
+  "color_jitter_hue": 0.1,
+  "color_jitter_val": 0.16,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    26,
+    18,
+    30
+  ],
+  "impasto_strength": 0.8,
+  "canvas_texture": "Canvas",
+  "texture_strength": 0.35,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

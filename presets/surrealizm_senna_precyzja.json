@@ -1,0 +1,84 @@
+{
+  "name": "Surrealizm / senna precyzja",
+  "category": "Malarstwo",
+  "era_or_movement": "Hiszpania / Paryż, 1929–1950",
+  "description": "Fotograficzna precyzja w nierealnym pejzażu: turkusowe niebo, piasek, wydłużone cienie i dziwnie spokojna, senna logika.",
+  "contrast": 0.3,
+  "saturation": 1.28,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    20,
+    32,
+    56
+  ],
+  "highlight_tint": [
+    255,
+    246,
+    214
+  ],
+  "tint_color": [
+    190,
+    225,
+    235
+  ],
+  "tint_strength": 0.05,
+  "palette": [
+    [
+      16,
+      36,
+      64
+    ],
+    [
+      52,
+      132,
+      156
+    ],
+    [
+      86,
+      66,
+      58
+    ],
+    [
+      180,
+      96,
+      64
+    ],
+    [
+      222,
+      196,
+      120
+    ],
+    [
+      238,
+      232,
+      214
+    ]
+  ],
+  "palette_strength": 0.42,
+  "brush_shape": "RoundSoft",
+  "min_brush_size": 1.2,
+  "max_brush_size": 8.0,
+  "stroke_length": 12.0,
+  "curvature": 0.18,
+  "flow_alignment": 0.88,
+  "opacity": 0.94,
+  "wet_mix": 0.1,
+  "color_jitter_hue": 0.01,
+  "color_jitter_val": 0.02,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    30,
+    30,
+    34
+  ],
+  "impasto_strength": 0.06,
+  "canvas_texture": "Canvas",
+  "texture_strength": 0.12,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

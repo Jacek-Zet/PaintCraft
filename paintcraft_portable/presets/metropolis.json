@@ -1,0 +1,84 @@
+{
+  "name": "Metropolis",
+  "category": "Kino",
+  "era_or_movement": "Niemcy, 1927",
+  "description": "Stalowe, niemal monochromatyczne miasto maszyn: twardy kontrast, srebrne światła i ciepłe akcenty sodu w geometrycznym kadrze.",
+  "contrast": 0.5,
+  "saturation": 0.28,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    8,
+    12,
+    18
+  ],
+  "highlight_tint": [
+    238,
+    242,
+    248
+  ],
+  "tint_color": [
+    168,
+    192,
+    212
+  ],
+  "tint_strength": 0.1,
+  "palette": [
+    [
+      6,
+      8,
+      12
+    ],
+    [
+      34,
+      44,
+      58
+    ],
+    [
+      92,
+      108,
+      126
+    ],
+    [
+      168,
+      184,
+      200
+    ],
+    [
+      232,
+      238,
+      242
+    ],
+    [
+      214,
+      150,
+      64
+    ]
+  ],
+  "palette_strength": 0.55,
+  "brush_shape": "BristleFlat",
+  "min_brush_size": 1.0,
+  "max_brush_size": 4.0,
+  "stroke_length": 9.0,
+  "curvature": 0.15,
+  "flow_alignment": 0.9,
+  "opacity": 0.97,
+  "wet_mix": 0.05,
+  "color_jitter_hue": 0.01,
+  "color_jitter_val": 0.02,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    18,
+    20,
+    24
+  ],
+  "impasto_strength": 0.0,
+  "canvas_texture": "None",
+  "texture_strength": 0.0,
+  "halation": 0.14,
+  "grain": 0.24,
+  "vignette": 0.32,
+  "scratches": 0.08,
+  "pixel_size": 0
+}

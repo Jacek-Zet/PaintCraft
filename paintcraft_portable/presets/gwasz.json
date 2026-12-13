@@ -1,0 +1,84 @@
+{
+  "name": "Gwasz",
+  "category": "Malarstwo",
+  "era_or_movement": "technika, pocz. XX w.",
+  "description": "Kryjące, matowe plamy kładzione na papierze: mocniejsze niż akwarela, bardziej płaskie niż olej, z ręcznie malowanym konturem.",
+  "contrast": 0.1,
+  "saturation": 1.18,
+  "posterize_levels": 5,
+  "shadow_tint": [
+    50,
+    60,
+    90
+  ],
+  "highlight_tint": [
+    255,
+    246,
+    225
+  ],
+  "tint_color": [
+    255,
+    255,
+    255
+  ],
+  "tint_strength": 0.0,
+  "palette": [
+    [
+      38,
+      52,
+      78
+    ],
+    [
+      188,
+      72,
+      60
+    ],
+    [
+      226,
+      178,
+      76
+    ],
+    [
+      92,
+      140,
+      120
+    ],
+    [
+      238,
+      228,
+      206
+    ],
+    [
+      160,
+      120,
+      100
+    ]
+  ],
+  "palette_strength": 0.5,
+  "brush_shape": "BristleFlat",
+  "min_brush_size": 4.0,
+  "max_brush_size": 24.0,
+  "stroke_length": 20.0,
+  "curvature": 0.25,
+  "flow_alignment": 0.45,
+  "opacity": 1.0,
+  "wet_mix": 0.04,
+  "color_jitter_hue": 0.02,
+  "color_jitter_val": 0.04,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    40,
+    36,
+    38
+  ],
+  "impasto_strength": 0.03,
+  "canvas_texture": "WatercolorPaper",
+  "texture_strength": 0.34,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

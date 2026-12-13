@@ -1,0 +1,53 @@
+{
+  "name": "Komiks Ligne Claire",
+  "category": "Komiks",
+  "era_or_movement": "Belgia, lata 50. XX w.",
+  "description": "Czysta, jednolita kreska, płaskie plamy koloru i rastrowane cienie w duchu belgijskiej szkoły komiksu.",
+  "contrast": 0.2,
+  "saturation": 1.4,
+  "posterize_levels": 5,
+  "shadow_tint": [
+    40,
+    50,
+    90
+  ],
+  "highlight_tint": [
+    255,
+    250,
+    225
+  ],
+  "tint_color": [
+    255,
+    255,
+    255
+  ],
+  "tint_strength": 0.0,
+  "palette": [],
+  "palette_strength": 0.0,
+  "brush_shape": "BristleFlat",
+  "min_brush_size": 4.5,
+  "max_brush_size": 24.0,
+  "stroke_length": 20.0,
+  "curvature": 0.15,
+  "flow_alignment": 0.6,
+  "opacity": 0.95,
+  "wet_mix": 0.0,
+  "color_jitter_hue": 0.0,
+  "color_jitter_val": 0.03,
+  "ink_edges": true,
+  "ink_threshold": 0.52,
+  "ink_thickness": 3.0,
+  "ink_color": [
+    20,
+    20,
+    28
+  ],
+  "impasto_strength": 0.0,
+  "canvas_texture": "ComicHalftone",
+  "texture_strength": 0.3,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

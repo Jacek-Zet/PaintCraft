@@ -1,0 +1,84 @@
+{
+  "name": "Symetryczny pastel / kino autorskie",
+  "category": "Kino",
+  "era_or_movement": "od lat 90.",
+  "description": "Pastelowe, starannie dobrane barwy i miękkie światło — symetryczny, teatralny kadr.",
+  "contrast": 0.05,
+  "saturation": 1.12,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    80,
+    92,
+    120
+  ],
+  "highlight_tint": [
+    255,
+    230,
+    214
+  ],
+  "tint_color": [
+    255,
+    206,
+    200
+  ],
+  "tint_strength": 0.08,
+  "palette": [
+    [
+      214,
+      150,
+      146
+    ],
+    [
+      214,
+      176,
+      104
+    ],
+    [
+      110,
+      146,
+      132
+    ],
+    [
+      122,
+      150,
+      182
+    ],
+    [
+      238,
+      226,
+      206
+    ],
+    [
+      52,
+      50,
+      58
+    ]
+  ],
+  "palette_strength": 0.5,
+  "brush_shape": "RoundSoft",
+  "min_brush_size": 1.0,
+  "max_brush_size": 3.2,
+  "stroke_length": 6.0,
+  "curvature": 0.15,
+  "flow_alignment": 0.85,
+  "opacity": 0.96,
+  "wet_mix": 0.05,
+  "color_jitter_hue": 0.01,
+  "color_jitter_val": 0.02,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    30,
+    28,
+    32
+  ],
+  "impasto_strength": 0.0,
+  "canvas_texture": "None",
+  "texture_strength": 0.0,
+  "halation": 0.06,
+  "grain": 0.12,
+  "vignette": 0.12,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

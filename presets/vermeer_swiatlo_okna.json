@@ -1,0 +1,84 @@
+{
+  "name": "Vermeer / światło okna",
+  "category": "Malarstwo",
+  "era_or_movement": "Delft, 1656–1675",
+  "description": "Perłowe światło z okna, chłodne cienie, ultramaryna i ochra — kameralna, wyciszona scena holenderskiego wnętrza.",
+  "contrast": 0.1,
+  "saturation": 1.05,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    36,
+    52,
+    78
+  ],
+  "highlight_tint": [
+    255,
+    250,
+    232
+  ],
+  "tint_color": [
+    225,
+    235,
+    240
+  ],
+  "tint_strength": 0.04,
+  "palette": [
+    [
+      20,
+      30,
+      54
+    ],
+    [
+      46,
+      86,
+      132
+    ],
+    [
+      146,
+      122,
+      96
+    ],
+    [
+      196,
+      164,
+      92
+    ],
+    [
+      238,
+      226,
+      198
+    ],
+    [
+      250,
+      248,
+      238
+    ]
+  ],
+  "palette_strength": 0.38,
+  "brush_shape": "RoundSoft",
+  "min_brush_size": 2.2,
+  "max_brush_size": 16.0,
+  "stroke_length": 26.0,
+  "curvature": 0.5,
+  "flow_alignment": 0.45,
+  "opacity": 0.87,
+  "wet_mix": 0.46,
+  "color_jitter_hue": 0.01,
+  "color_jitter_val": 0.03,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    30,
+    30,
+    34
+  ],
+  "impasto_strength": 0.14,
+  "canvas_texture": "Canvas",
+  "texture_strength": 0.2,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

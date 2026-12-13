@@ -1,0 +1,11 @@
+# Build output
+/target
+
+# Offline QA renders
+/preview
+/qa_*.png
+
+# Local editor noise
+/.vscode
+/.idea
+*.swp

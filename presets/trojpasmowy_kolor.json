@@ -1,0 +1,84 @@
+{
+  "name": "Trójpasmowy kolor / klasyczne Hollywood",
+  "category": "Kino",
+  "era_or_movement": "Hollywood, 1939–1955",
+  "description": "Nasycone, niemal kolorowane barwy, ciepłe światło i miękka, studyjna elegancja trójpasmowego koloru.",
+  "contrast": 0.08,
+  "saturation": 1.55,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    30,
+    50,
+    80
+  ],
+  "highlight_tint": [
+    255,
+    238,
+    205
+  ],
+  "tint_color": [
+    255,
+    205,
+    160
+  ],
+  "tint_strength": 0.06,
+  "palette": [
+    [
+      190,
+      48,
+      38
+    ],
+    [
+      24,
+      110,
+      112
+    ],
+    [
+      232,
+      176,
+      72
+    ],
+    [
+      244,
+      224,
+      188
+    ],
+    [
+      60,
+      38,
+      70
+    ],
+    [
+      96,
+      150,
+      178
+    ]
+  ],
+  "palette_strength": 0.5,
+  "brush_shape": "RoundSoft",
+  "min_brush_size": 1.0,
+  "max_brush_size": 4.0,
+  "stroke_length": 7.0,
+  "curvature": 0.25,
+  "flow_alignment": 0.82,
+  "opacity": 0.95,
+  "wet_mix": 0.08,
+  "color_jitter_hue": 0.02,
+  "color_jitter_val": 0.03,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    30,
+    28,
+    30
+  ],
+  "impasto_strength": 0.0,
+  "canvas_texture": "None",
+  "texture_strength": 0.0,
+  "halation": 0.18,
+  "grain": 0.22,
+  "vignette": 0.22,
+  "scratches": 0.05,
+  "pixel_size": 0
+}

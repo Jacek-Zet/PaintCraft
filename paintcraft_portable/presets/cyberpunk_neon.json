@@ -1,0 +1,79 @@
+{
+  "name": "Cyberpunk neon",
+  "category": "Kino",
+  "era_or_movement": "1982–",
+  "description": "Fioletowe cienie, turkusowe światła i gęsta miejska atmosfera nocnego neonowego miasta.",
+  "contrast": 0.3,
+  "saturation": 1.65,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    14,
+    8,
+    40
+  ],
+  "highlight_tint": [
+    110,
+    248,
+    232
+  ],
+  "tint_color": [
+    34,
+    16,
+    88
+  ],
+  "tint_strength": 0.18,
+  "palette": [
+    [
+      14,
+      10,
+      32
+    ],
+    [
+      52,
+      20,
+      96
+    ],
+    [
+      16,
+      196,
+      210
+    ],
+    [
+      236,
+      44,
+      148
+    ],
+    [
+      240,
+      220,
+      120
+    ]
+  ],
+  "palette_strength": 0.58,
+  "brush_shape": "RoundSoft",
+  "min_brush_size": 1.0,
+  "max_brush_size": 3.8,
+  "stroke_length": 6.0,
+  "curvature": 0.2,
+  "flow_alignment": 0.86,
+  "opacity": 0.96,
+  "wet_mix": 0.06,
+  "color_jitter_hue": 0.05,
+  "color_jitter_val": 0.08,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    20,
+    18,
+    30
+  ],
+  "impasto_strength": 0.0,
+  "canvas_texture": "None",
+  "texture_strength": 0.0,
+  "halation": 0.42,
+  "grain": 0.22,
+  "vignette": 0.38,
+  "scratches": 0.04,
+  "pixel_size": 0
+}

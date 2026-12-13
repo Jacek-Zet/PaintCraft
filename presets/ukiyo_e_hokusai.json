@@ -1,0 +1,79 @@
+{
+  "name": "Ukiyo-e / Hokusai",
+  "category": "Malarstwo",
+  "era_or_movement": "Japonia, 1830–1849",
+  "description": "Płaskie, czyste plamy koloru, odważny kontur i papierowa faktura japońskiego drzeworytu.",
+  "contrast": 0.18,
+  "saturation": 1.2,
+  "posterize_levels": 5,
+  "shadow_tint": [
+    32,
+    56,
+    90
+  ],
+  "highlight_tint": [
+    255,
+    246,
+    222
+  ],
+  "tint_color": [
+    255,
+    255,
+    255
+  ],
+  "tint_strength": 0.0,
+  "palette": [
+    [
+      30,
+      52,
+      92
+    ],
+    [
+      214,
+      86,
+      58
+    ],
+    [
+      96,
+      140,
+      112
+    ],
+    [
+      234,
+      214,
+      170
+    ],
+    [
+      40,
+      38,
+      36
+    ]
+  ],
+  "palette_strength": 0.5,
+  "brush_shape": "BristleFlat",
+  "min_brush_size": 3.0,
+  "max_brush_size": 18.0,
+  "stroke_length": 14.0,
+  "curvature": 0.2,
+  "flow_alignment": 0.55,
+  "opacity": 0.92,
+  "wet_mix": 0.08,
+  "color_jitter_hue": 0.03,
+  "color_jitter_val": 0.06,
+  "ink_edges": true,
+  "ink_threshold": 0.55,
+  "ink_thickness": 2.2,
+  "ink_color": [
+    22,
+    26,
+    38
+  ],
+  "impasto_strength": 0.0,
+  "canvas_texture": "WatercolorPaper",
+  "texture_strength": 0.3,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

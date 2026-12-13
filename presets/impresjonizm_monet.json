@@ -1,0 +1,84 @@
+{
+  "name": "Impresjonizm / Monet",
+  "category": "Malarstwo",
+  "era_or_movement": "Claude Monet, 1872–1892",
+  "description": "Roztańczone refleksy światła, krótkie nakładane dabs i chłodna paleta lilii wodnych zamiast linearnego rysunku.",
+  "contrast": 0.02,
+  "saturation": 1.1,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    58,
+    66,
+    110
+  ],
+  "highlight_tint": [
+    255,
+    238,
+    210
+  ],
+  "tint_color": [
+    255,
+    255,
+    255
+  ],
+  "tint_strength": 0.0,
+  "palette": [
+    [
+      110,
+      132,
+      180
+    ],
+    [
+      150,
+      178,
+      198
+    ],
+    [
+      124,
+      158,
+      124
+    ],
+    [
+      196,
+      206,
+      162
+    ],
+    [
+      240,
+      228,
+      196
+    ],
+    [
+      214,
+      168,
+      176
+    ]
+  ],
+  "palette_strength": 0.4,
+  "brush_shape": "BristleFlat",
+  "min_brush_size": 2.5,
+  "max_brush_size": 16.0,
+  "stroke_length": 18.0,
+  "curvature": 0.5,
+  "flow_alignment": 0.35,
+  "opacity": 0.55,
+  "wet_mix": 0.5,
+  "color_jitter_hue": 0.05,
+  "color_jitter_val": 0.1,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.5,
+  "ink_color": [
+    30,
+    25,
+    20
+  ],
+  "impasto_strength": 0.25,
+  "canvas_texture": "Canvas",
+  "texture_strength": 0.3,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

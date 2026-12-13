@@ -1,0 +1,53 @@
+{
+  "name": "Malowana animacja japońska",
+  "category": "Animacja",
+  "era_or_movement": "Japonia, od lat 80.",
+  "description": "Ciepłe, ręcznie malowane tła: soczysta zieleń, czyste niebo i miękka akwarelowa mgła.",
+  "contrast": 0.08,
+  "saturation": 1.25,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    70,
+    100,
+    130
+  ],
+  "highlight_tint": [
+    255,
+    248,
+    220
+  ],
+  "tint_color": [
+    255,
+    255,
+    255
+  ],
+  "tint_strength": 0.0,
+  "palette": [],
+  "palette_strength": 0.0,
+  "brush_shape": "RoundSoft",
+  "min_brush_size": 2.0,
+  "max_brush_size": 14.0,
+  "stroke_length": 18.0,
+  "curvature": 0.5,
+  "flow_alignment": 0.4,
+  "opacity": 0.5,
+  "wet_mix": 0.5,
+  "color_jitter_hue": 0.03,
+  "color_jitter_val": 0.06,
+  "ink_edges": false,
+  "ink_threshold": 0.4,
+  "ink_thickness": 1.2,
+  "ink_color": [
+    45,
+    50,
+    45
+  ],
+  "impasto_strength": 0.08,
+  "canvas_texture": "WatercolorPaper",
+  "texture_strength": 0.3,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

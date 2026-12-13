@@ -1,0 +1,53 @@
+{
+  "name": "Realizm filmowy",
+  "category": "Kino",
+  "era_or_movement": "kino dokumentalne, od lat 50.",
+  "description": "Naturalne światło, uczciwy kolor i widoczna faktura skóry — bez upiększeń, filtrów i stylizacji; kamera patrzy, nie poprawia.",
+  "contrast": 0.04,
+  "saturation": 1.02,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    30,
+    32,
+    36
+  ],
+  "highlight_tint": [
+    255,
+    252,
+    244
+  ],
+  "tint_color": [
+    255,
+    255,
+    255
+  ],
+  "tint_strength": 0.0,
+  "palette": [],
+  "palette_strength": 0.0,
+  "brush_shape": "RoundSoft",
+  "min_brush_size": 0.9,
+  "max_brush_size": 5.5,
+  "stroke_length": 7.0,
+  "curvature": 0.15,
+  "flow_alignment": 0.9,
+  "opacity": 0.96,
+  "wet_mix": 0.06,
+  "color_jitter_hue": 0.005,
+  "color_jitter_val": 0.02,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    24,
+    24,
+    26
+  ],
+  "impasto_strength": 0.02,
+  "canvas_texture": "None",
+  "texture_strength": 0.0,
+  "halation": 0.04,
+  "grain": 0.16,
+  "vignette": 0.08,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

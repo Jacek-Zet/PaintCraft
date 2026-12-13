@@ -1,0 +1,84 @@
+{
+  "name": "Flat TV / animacja telewizyjna",
+  "category": "Animacja",
+  "era_or_movement": "od lat 90.",
+  "description": "Odważne, płaskie kolory, gruby kontur i maksymalna czytelność telewizyjnej kreskówki.",
+  "contrast": 0.2,
+  "saturation": 1.6,
+  "posterize_levels": 4,
+  "shadow_tint": [
+    35,
+    30,
+    70
+  ],
+  "highlight_tint": [
+    255,
+    250,
+    225
+  ],
+  "tint_color": [
+    255,
+    255,
+    255
+  ],
+  "tint_strength": 0.0,
+  "palette": [
+    [
+      238,
+      72,
+      58
+    ],
+    [
+      44,
+      120,
+      202
+    ],
+    [
+      246,
+      196,
+      48
+    ],
+    [
+      64,
+      178,
+      120
+    ],
+    [
+      246,
+      240,
+      228
+    ],
+    [
+      34,
+      32,
+      40
+    ]
+  ],
+  "palette_strength": 0.55,
+  "brush_shape": "BristleFlat",
+  "min_brush_size": 4.0,
+  "max_brush_size": 24.0,
+  "stroke_length": 18.0,
+  "curvature": 0.25,
+  "flow_alignment": 0.6,
+  "opacity": 1.0,
+  "wet_mix": 0.0,
+  "color_jitter_hue": 0.02,
+  "color_jitter_val": 0.04,
+  "ink_edges": true,
+  "ink_threshold": 0.46,
+  "ink_thickness": 3.2,
+  "ink_color": [
+    15,
+    15,
+    20
+  ],
+  "impasto_strength": 0.0,
+  "canvas_texture": "SmoothCel",
+  "texture_strength": 0.08,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

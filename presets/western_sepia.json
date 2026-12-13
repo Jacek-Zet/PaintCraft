@@ -1,0 +1,79 @@
+{
+  "name": "Western / sepia",
+  "category": "Kino",
+  "era_or_movement": "lata 50.–60.",
+  "description": "Wypalona sepia, kurz i twarde słońce — kadr jak z klasycznego westernu.",
+  "contrast": 0.28,
+  "saturation": 0.35,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    38,
+    26,
+    16
+  ],
+  "highlight_tint": [
+    246,
+    222,
+    178
+  ],
+  "tint_color": [
+    206,
+    160,
+    96
+  ],
+  "tint_strength": 0.16,
+  "palette": [
+    [
+      42,
+      32,
+      22
+    ],
+    [
+      110,
+      82,
+      54
+    ],
+    [
+      176,
+      140,
+      96
+    ],
+    [
+      224,
+      198,
+      156
+    ],
+    [
+      236,
+      224,
+      196
+    ]
+  ],
+  "palette_strength": 0.62,
+  "brush_shape": "DryBrush",
+  "min_brush_size": 1.2,
+  "max_brush_size": 5.0,
+  "stroke_length": 9.0,
+  "curvature": 0.2,
+  "flow_alignment": 0.78,
+  "opacity": 0.94,
+  "wet_mix": 0.1,
+  "color_jitter_hue": 0.02,
+  "color_jitter_val": 0.06,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    30,
+    24,
+    18
+  ],
+  "impasto_strength": 0.0,
+  "canvas_texture": "None",
+  "texture_strength": 0.0,
+  "halation": 0.05,
+  "grain": 0.34,
+  "vignette": 0.42,
+  "scratches": 0.22,
+  "pixel_size": 0
+}

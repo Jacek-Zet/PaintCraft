@@ -1,0 +1,84 @@
+{
+  "name": "Pionowy komiks cyfrowy",
+  "category": "Komiks",
+  "era_or_movement": "Korea / global, od lat 2000.",
+  "description": "Czysta cyfrowa kreska, miękkie pastelowe cieniowanie i jasna, czytelna paleta — kadr zaprojektowany pod pionowe przewijanie na telefonie.",
+  "contrast": 0.08,
+  "saturation": 1.22,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    70,
+    80,
+    120
+  ],
+  "highlight_tint": [
+    255,
+    248,
+    240
+  ],
+  "tint_color": [
+    255,
+    230,
+    240
+  ],
+  "tint_strength": 0.05,
+  "palette": [
+    [
+      250,
+      220,
+      214
+    ],
+    [
+      246,
+      190,
+      200
+    ],
+    [
+      150,
+      180,
+      226
+    ],
+    [
+      236,
+      214,
+      178
+    ],
+    [
+      120,
+      108,
+      140
+    ],
+    [
+      250,
+      248,
+      246
+    ]
+  ],
+  "palette_strength": 0.34,
+  "brush_shape": "RoundSoft",
+  "min_brush_size": 3.0,
+  "max_brush_size": 16.0,
+  "stroke_length": 12.0,
+  "curvature": 0.3,
+  "flow_alignment": 0.45,
+  "opacity": 1.0,
+  "wet_mix": 0.18,
+  "color_jitter_hue": 0.005,
+  "color_jitter_val": 0.02,
+  "ink_edges": true,
+  "ink_threshold": 0.55,
+  "ink_thickness": 1.8,
+  "ink_color": [
+    50,
+    46,
+    58
+  ],
+  "impasto_strength": 0.0,
+  "canvas_texture": "SmoothCel",
+  "texture_strength": 0.06,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

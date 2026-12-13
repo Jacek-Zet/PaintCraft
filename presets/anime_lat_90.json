@@ -1,0 +1,79 @@
+{
+  "name": "Anime lat 90.",
+  "category": "Animacja",
+  "era_or_movement": "Japonia, 1990–1999",
+  "description": "Płaskie cienie, czytelny kontur i nasycone barwy klasycznej serii animowanej.",
+  "contrast": 0.15,
+  "saturation": 1.35,
+  "posterize_levels": 5,
+  "shadow_tint": [
+    35,
+    35,
+    80
+  ],
+  "highlight_tint": [
+    255,
+    248,
+    225
+  ],
+  "tint_color": [
+    255,
+    255,
+    255
+  ],
+  "tint_strength": 0.0,
+  "palette": [
+    [
+      232,
+      120,
+      150
+    ],
+    [
+      92,
+      128,
+      196
+    ],
+    [
+      244,
+      214,
+      160
+    ],
+    [
+      90,
+      70,
+      120
+    ],
+    [
+      240,
+      238,
+      232
+    ]
+  ],
+  "palette_strength": 0.35,
+  "brush_shape": "BristleFlat",
+  "min_brush_size": 2.5,
+  "max_brush_size": 16.0,
+  "stroke_length": 15.0,
+  "curvature": 0.3,
+  "flow_alignment": 0.65,
+  "opacity": 1.0,
+  "wet_mix": 0.0,
+  "color_jitter_hue": 0.02,
+  "color_jitter_val": 0.05,
+  "ink_edges": true,
+  "ink_threshold": 0.52,
+  "ink_thickness": 2.4,
+  "ink_color": [
+    20,
+    20,
+    28
+  ],
+  "impasto_strength": 0.0,
+  "canvas_texture": "SmoothCel",
+  "texture_strength": 0.1,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use PaintCraft in research, teaching, or a published project, please cite it using this metadata."
+type: software
+title: "PaintCraft"
+abstract: "A local, deterministic painterly style engine for photos and video, written in Rust with egui."
+authors:
+  - family-names: "Zasadzki"
+    given-names: "Sławomir"
+    alias: "VIDEOGRAF"
+version: 0.1.0
+date-released: 2026-12-11
+license: "MIT OR Apache-2.0"
+keywords:
+  - painting
+  - image processing
+  - video
+  - Rust
+  - egui

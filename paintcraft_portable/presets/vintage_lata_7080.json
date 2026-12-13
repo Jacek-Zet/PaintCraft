@@ -1,0 +1,84 @@
+{
+  "name": "Vintage / lata 70.–80.",
+  "category": "Kino",
+  "era_or_movement": "1970–1989",
+  "description": "Wyblakła, ciepła taśma: amberowy odcień, miękkie światła, ziarno i winieta — nostalgiczny kadr z rodzinnego albumu.",
+  "contrast": 0.1,
+  "saturation": 0.82,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    58,
+    44,
+    32
+  ],
+  "highlight_tint": [
+    255,
+    228,
+    176
+  ],
+  "tint_color": [
+    236,
+    178,
+    108
+  ],
+  "tint_strength": 0.16,
+  "palette": [
+    [
+      40,
+      32,
+      26
+    ],
+    [
+      104,
+      78,
+      58
+    ],
+    [
+      168,
+      132,
+      96
+    ],
+    [
+      212,
+      184,
+      142
+    ],
+    [
+      238,
+      222,
+      192
+    ],
+    [
+      150,
+      150,
+      130
+    ]
+  ],
+  "palette_strength": 0.3,
+  "brush_shape": "RoundSoft",
+  "min_brush_size": 1.2,
+  "max_brush_size": 6.0,
+  "stroke_length": 8.0,
+  "curvature": 0.2,
+  "flow_alignment": 0.8,
+  "opacity": 0.92,
+  "wet_mix": 0.12,
+  "color_jitter_hue": 0.01,
+  "color_jitter_val": 0.04,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    36,
+    28,
+    22
+  ],
+  "impasto_strength": 0.0,
+  "canvas_texture": "None",
+  "texture_strength": 0.0,
+  "halation": 0.24,
+  "grain": 0.46,
+  "vignette": 0.5,
+  "scratches": 0.24,
+  "pixel_size": 0
+}

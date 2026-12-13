@@ -1,0 +1,74 @@
+{
+  "name": "Kino nieme",
+  "category": "Kino",
+  "era_or_movement": "1895–1929",
+  "description": "Ciepła sepia, silne światłocienie, ziarno i rysy taśmy — niemy kadr sprzed stu lat.",
+  "contrast": 0.34,
+  "saturation": 0.0,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    22,
+    18,
+    14
+  ],
+  "highlight_tint": [
+    238,
+    224,
+    192
+  ],
+  "tint_color": [
+    204,
+    172,
+    124
+  ],
+  "tint_strength": 0.14,
+  "palette": [
+    [
+      26,
+      22,
+      18
+    ],
+    [
+      92,
+      80,
+      64
+    ],
+    [
+      164,
+      144,
+      112
+    ],
+    [
+      222,
+      206,
+      178
+    ]
+  ],
+  "palette_strength": 0.6,
+  "brush_shape": "DryBrush",
+  "min_brush_size": 1.2,
+  "max_brush_size": 4.5,
+  "stroke_length": 8.0,
+  "curvature": 0.2,
+  "flow_alignment": 0.8,
+  "opacity": 0.95,
+  "wet_mix": 0.08,
+  "color_jitter_hue": 0.0,
+  "color_jitter_val": 0.04,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    20,
+    18,
+    14
+  ],
+  "impasto_strength": 0.0,
+  "canvas_texture": "None",
+  "texture_strength": 0.0,
+  "halation": 0.07,
+  "grain": 0.46,
+  "vignette": 0.5,
+  "scratches": 0.38,
+  "pixel_size": 0
+}

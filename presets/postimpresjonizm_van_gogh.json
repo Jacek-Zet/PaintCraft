@@ -1,0 +1,84 @@
+{
+  "name": "Postimpresjonizm / Van Gogh",
+  "category": "Malarstwo",
+  "era_or_movement": "Niderlandy / Francja, 1886–1890",
+  "description": "Namiętne, wirujące smugi czystego koloru, gruba impastowa faktura i rytmiczne pole przepływu.",
+  "contrast": 0.12,
+  "saturation": 1.22,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    34,
+    48,
+    96
+  ],
+  "highlight_tint": [
+    255,
+    228,
+    150
+  ],
+  "tint_color": [
+    255,
+    255,
+    255
+  ],
+  "tint_strength": 0.0,
+  "palette": [
+    [
+      30,
+      50,
+      120
+    ],
+    [
+      72,
+      112,
+      176
+    ],
+    [
+      238,
+      188,
+      68
+    ],
+    [
+      222,
+      128,
+      46
+    ],
+    [
+      62,
+      122,
+      84
+    ],
+    [
+      240,
+      230,
+      202
+    ]
+  ],
+  "palette_strength": 0.35,
+  "brush_shape": "BristleFlat",
+  "min_brush_size": 2.5,
+  "max_brush_size": 18.0,
+  "stroke_length": 34.0,
+  "curvature": 0.75,
+  "flow_alignment": 0.9,
+  "opacity": 0.85,
+  "wet_mix": 0.2,
+  "color_jitter_hue": 0.12,
+  "color_jitter_val": 0.16,
+  "ink_edges": false,
+  "ink_threshold": 0.4,
+  "ink_thickness": 1.5,
+  "ink_color": [
+    35,
+    28,
+    20
+  ],
+  "impasto_strength": 0.75,
+  "canvas_texture": "Canvas",
+  "texture_strength": 0.25,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

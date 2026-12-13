@@ -1,0 +1,53 @@
+{
+  "name": "Realizm malarski",
+  "category": "Malarstwo",
+  "era_or_movement": "Współczesność",
+  "description": "Możliwie wierne, ale wyraźnie malarskie oddanie detalu: drobny pędzel, gęste pociągnięcia i delikatna faktura płótna.",
+  "contrast": 0.05,
+  "saturation": 1.08,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    40,
+    44,
+    58
+  ],
+  "highlight_tint": [
+    255,
+    248,
+    236
+  ],
+  "tint_color": [
+    255,
+    255,
+    255
+  ],
+  "tint_strength": 0.0,
+  "palette": [],
+  "palette_strength": 0.0,
+  "brush_shape": "RoundSoft",
+  "min_brush_size": 1.6,
+  "max_brush_size": 12.0,
+  "stroke_length": 13.0,
+  "curvature": 0.3,
+  "flow_alignment": 0.78,
+  "opacity": 0.88,
+  "wet_mix": 0.2,
+  "color_jitter_hue": 0.015,
+  "color_jitter_val": 0.04,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    28,
+    24,
+    22
+  ],
+  "impasto_strength": 0.12,
+  "canvas_texture": "Canvas",
+  "texture_strength": 0.16,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

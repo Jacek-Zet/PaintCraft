@@ -1,0 +1,74 @@
+{
+  "name": "Komiks noir / wysoki kontrast",
+  "category": "Komiks",
+  "era_or_movement": "USA, 1991",
+  "description": "Kontrastowa czerń, biały błysk i ciężkie kontury — brutalny, deszczowy neo-noir.",
+  "contrast": 0.32,
+  "saturation": 0.05,
+  "posterize_levels": 4,
+  "shadow_tint": [
+    0,
+    0,
+    0
+  ],
+  "highlight_tint": [
+    245,
+    245,
+    245
+  ],
+  "tint_color": [
+    255,
+    255,
+    255
+  ],
+  "tint_strength": 0.0,
+  "palette": [
+    [
+      10,
+      10,
+      12
+    ],
+    [
+      70,
+      70,
+      74
+    ],
+    [
+      200,
+      200,
+      200
+    ],
+    [
+      214,
+      48,
+      42
+    ]
+  ],
+  "palette_strength": 0.72,
+  "brush_shape": "DryBrush",
+  "min_brush_size": 2.5,
+  "max_brush_size": 18.0,
+  "stroke_length": 20.0,
+  "curvature": 0.2,
+  "flow_alignment": 0.7,
+  "opacity": 0.95,
+  "wet_mix": 0.05,
+  "color_jitter_hue": 0.0,
+  "color_jitter_val": 0.06,
+  "ink_edges": true,
+  "ink_threshold": 0.48,
+  "ink_thickness": 3.2,
+  "ink_color": [
+    0,
+    0,
+    0
+  ],
+  "impasto_strength": 0.0,
+  "canvas_texture": "ComicHalftone",
+  "texture_strength": 0.5,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

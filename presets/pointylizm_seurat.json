@@ -1,0 +1,89 @@
+{
+  "name": "Pointylizm / Seurat",
+  "category": "Malarstwo",
+  "era_or_movement": "Georges Seurat, 1884–1891",
+  "description": "Tysiące drobnych, czystych punktów; optyczne mieszanie barw daje świetlistą, chłodną mgłę zamiast gładkich przejść.",
+  "contrast": 0.04,
+  "saturation": 1.18,
+  "posterize_levels": 0,
+  "shadow_tint": [
+    60,
+    70,
+    120
+  ],
+  "highlight_tint": [
+    255,
+    248,
+    220
+  ],
+  "tint_color": [
+    255,
+    255,
+    255
+  ],
+  "tint_strength": 0.0,
+  "palette": [
+    [
+      84,
+      116,
+      172
+    ],
+    [
+      126,
+      174,
+      196
+    ],
+    [
+      112,
+      162,
+      122
+    ],
+    [
+      242,
+      200,
+      96
+    ],
+    [
+      228,
+      148,
+      92
+    ],
+    [
+      188,
+      150,
+      184
+    ],
+    [
+      240,
+      232,
+      214
+    ]
+  ],
+  "palette_strength": 0.62,
+  "brush_shape": "HalftoneDot",
+  "min_brush_size": 1.0,
+  "max_brush_size": 6.0,
+  "stroke_length": 4.0,
+  "curvature": 0.1,
+  "flow_alignment": 0.24,
+  "opacity": 0.8,
+  "wet_mix": 0.05,
+  "color_jitter_hue": 0.04,
+  "color_jitter_val": 0.1,
+  "ink_edges": false,
+  "ink_threshold": 0.45,
+  "ink_thickness": 1.0,
+  "ink_color": [
+    30,
+    30,
+    40
+  ],
+  "impasto_strength": 0.03,
+  "canvas_texture": "Canvas",
+  "texture_strength": 0.18,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}

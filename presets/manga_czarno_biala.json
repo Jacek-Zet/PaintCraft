@@ -1,0 +1,74 @@
+{
+  "name": "Manga czarno-biała",
+  "category": "Komiks",
+  "era_or_movement": "Japonia, od lat 50.",
+  "description": "Czysta czerń i biel, rastrowane półtony oraz precyzyjna kreska japońskiego komiksu.",
+  "contrast": 0.25,
+  "saturation": 0.0,
+  "posterize_levels": 4,
+  "shadow_tint": [
+    0,
+    0,
+    0
+  ],
+  "highlight_tint": [
+    255,
+    255,
+    255
+  ],
+  "tint_color": [
+    255,
+    255,
+    255
+  ],
+  "tint_strength": 0.0,
+  "palette": [
+    [
+      18,
+      18,
+      20
+    ],
+    [
+      92,
+      92,
+      96
+    ],
+    [
+      168,
+      168,
+      172
+    ],
+    [
+      236,
+      236,
+      238
+    ]
+  ],
+  "palette_strength": 0.65,
+  "brush_shape": "DryBrush",
+  "min_brush_size": 1.5,
+  "max_brush_size": 12.0,
+  "stroke_length": 12.0,
+  "curvature": 0.3,
+  "flow_alignment": 0.75,
+  "opacity": 0.9,
+  "wet_mix": 0.05,
+  "color_jitter_hue": 0.0,
+  "color_jitter_val": 0.05,
+  "ink_edges": true,
+  "ink_threshold": 0.6,
+  "ink_thickness": 1.8,
+  "ink_color": [
+    10,
+    10,
+    10
+  ],
+  "impasto_strength": 0.0,
+  "canvas_texture": "ComicHalftone",
+  "texture_strength": 0.4,
+  "halation": 0.0,
+  "grain": 0.0,
+  "vignette": 0.0,
+  "scratches": 0.0,
+  "pixel_size": 0
+}
