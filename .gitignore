@@ -1,11 +1,15 @@
-# Build output
-/target
+# Rust target directory
+target/
 
-# Offline QA renders
-/preview
-/qa_*.png
+# Cargo lock (can be regenerated)
+Cargo.lock
 
-# Local editor noise
-/.vscode
-/.idea
-*.swp
+# Portable ZIP (not needed in repo)
+paintcraft_portable.zip
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
